@@ -27,11 +27,10 @@
     "procurementCategories": {
       "title": "Procurement categories",
       "type": "array",
-      "description": "Keep rows whose procurementCategory-categorieApprovisionnement is one of these codes (e.g. CNST, GD, SRV, SVRTGD).",
+      "description": "Keep rows whose procurementCategory matches one of these strings. Use codes CNST, GD, SRV, or SVRTGD (leading * in the CSV is ignored when matching).",
       "editor": "stringList",
       "items": {
-        "type": "string",
-        "enum": ["CNST", "GD", "SRV", "SVRTGD"]
+        "type": "string"
       }
     },
     "minClosingDate": {

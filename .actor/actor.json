@@ -3,7 +3,7 @@
   "name": "canadabuys-open-tenders",
   "title": "CanadaBuys open federal tenders",
   "description": "Downloads the official CanadaBuys open tender notices CSV (federal) and stores one dataset item per tender.",
-  "version": "0.0.1",
+  "version": "0.0",
   "dockerfile": "../Dockerfile",
   "readme": "../README.md",
   "input": "./input_schema.json",
