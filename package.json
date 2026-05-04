@@ -1,0 +1,14 @@
+{
+  "name": "canadabuys-open-tenders",
+  "version": "0.0.1",
+  "description": "Loads CanadaBuys open federal tender notices from the official PSPC CSV into an Apify dataset.",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "csv-parse": "^5.6.0"
+  }
+}

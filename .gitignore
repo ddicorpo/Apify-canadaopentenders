@@ -1,0 +1,6 @@
+node_modules
+apify_storage
+.DS_Store
+*.log
+storage/datasets
+storage/request_queues

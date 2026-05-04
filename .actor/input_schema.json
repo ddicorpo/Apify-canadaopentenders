@@ -1,0 +1,52 @@
+{
+  "title": "CanadaBuys open tenders input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "csvUrl": {
+      "title": "CSV URL",
+      "type": "string",
+      "description": "URL of the open tender notices CSV. Defaults to the official CanadaBuys open-data file.",
+      "editor": "textfield",
+      "default": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+      "prefill": "https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv"
+    },
+    "maxItems": {
+      "title": "Max items",
+      "type": "integer",
+      "description": "Stop after pushing this many matching rows (omit for no limit).",
+      "minimum": 1,
+      "editor": "number"
+    },
+    "titleContains": {
+      "title": "Title contains",
+      "type": "string",
+      "description": "Case-insensitive substring match against English or French title columns.",
+      "editor": "textfield"
+    },
+    "procurementCategories": {
+      "title": "Procurement categories",
+      "type": "array",
+      "description": "Keep rows whose procurementCategory-categorieApprovisionnement is one of these codes (e.g. CNST, GD, SRV, SVRTGD).",
+      "editor": "stringList",
+      "items": {
+        "type": "string",
+        "enum": ["CNST", "GD", "SRV", "SVRTGD"]
+      }
+    },
+    "minClosingDate": {
+      "title": "Min closing date",
+      "type": "string",
+      "description": "Inclusive minimum tender closing date (YYYY-MM-DD). Parsed from tenderClosingDate-appelOffresDateCloture.",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "maxClosingDate": {
+      "title": "Max closing date",
+      "type": "string",
+      "description": "Inclusive maximum tender closing date (YYYY-MM-DD).",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}
